@@ -26,7 +26,7 @@
 | **Postcondition**   | The user sees a list of vehicles that match the selected fuel efficiency criteria.               |
 
 
-##Usecase Expanded
+## Usecase Expanded
 
 | UC1. View Fuel Efficiency Data for a Vehicle |
 |---------------------------------------------------------------------|
@@ -41,7 +41,7 @@
 |------------------------|
 
 
-##Diagram
+## Diagram
 
 
 
