@@ -26,4 +26,29 @@
 | **Postcondition**   | The user sees a list of vehicles that match the selected fuel efficiency criteria.               |
 
 
+##Usecase Expanded
+
+| UC1. View Fuel Efficiency Data for a Vehicle |
+|---------------------------------------------------------------------|
+| Preconditions: The user is logged into the app, and the app has access to up-to-date fuel efficiency data for vehicles from 2021–2025. |
+
+| Actor: Registered User | System: Fuel Efficiency App |
+|------------------------|-----------------------------|
+| TUCBW: The user opens the app and navigates to the vehicle selection screen. | 1. The app displays a list of Toyota vehicle models for selection. <br> 2. The user selects a specific model and year from the list. <br> 3. The app retrieves and displays the detailed fuel efficiency data (miles per gallon) for the selected vehicle. <br> 4. The app updates the display with the selected vehicle's information. |
+| TUCEW: The user can view the detailed fuel efficiency data for the selected vehicle (e.g., MPG). | 1. The app ensures the data shown is accurate and up-to-date. <br> 2. If the data for the selected vehicle is unavailable, the app displays an error message. |
+
+| Postcondition: The user can view the detailed fuel efficiency data (e.g., MPG) for the selected vehicle, or an error message is shown if no data is available. |
+|------------------------|
+
+
+##Diagram
+
+
+
+| **Use Case**                                        | **Functional Requirement**                                                                                      |
+|----------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| UC1: View Fuel Efficiency Data for a Vehicle      | The app must provide users with detailed fuel efficiency data (miles per gallon) for all Toyota vehicles released between 2021 and 2025. |
+| UC3: Filter Vehicles by Fuel Efficiency           | The app must allow users to filter vehicles based on model year, vehicle name, and trim (e.g., 4Runner 4WD, AWD, Camry XLE, etc.).       |
+| UC2: Compare Fuel Efficiency of Multiple Vehicles | The app must include a feature to compare fuel efficiency across different Toyota models for the selected years (2021–2025).            |
+
 
