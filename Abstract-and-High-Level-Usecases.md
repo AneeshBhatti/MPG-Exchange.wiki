@@ -43,6 +43,7 @@
 
 ## Diagram
 
+![Fuel Efficiency App Diagram](https://github.com/yourusername/yourrepository/wiki/image.png)
 
 
 | **Use Case**                                        | **Functional Requirement**                                                                                      |
