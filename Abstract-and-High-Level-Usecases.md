@@ -43,7 +43,7 @@
 
 ## Diagram
 
-![Fuel Efficiency App Diagram](https://github.com/yourusername/yourrepository/wiki/image.png)
+![Fuel Efficiency App Diagram](https://github.com/AneeshBhatti/MPG-Exchange/blob/main/Toyota%20Usecase%20Diagram.png)
 
 
 | **Use Case**                                        | **Functional Requirement**                                                                                      |
